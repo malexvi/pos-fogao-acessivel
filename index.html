@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fogão Acessível: Interface Inclusiva</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f5f3; font-family:Verdana, Arial, sans-serif; color:#222222; line-height:1.6;">
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header style="background-color:#171717; color:#ffffff; padding:28px 20px; text-align:center;">
+    <h1 style="margin:0; font-size:32px; color:#ffffff;">Fogão Acessível: Interface Inclusiva</h1>
+    <p style="margin:8px 0 0 0; font-size:15px; color:#c9c9c9; max-width:700px; margin-left:auto; margin-right:auto;">
+      Projeto de reformulação da interface de um fogão, pensado com empatia para pessoas com diferentes tipos de deficiência e necessidades específicas.
+    </p>
+    <nav style="margin-top:18px;">
+      <ul style="list-style:none; display:block; padding:0; margin:0;">
+        <li style="display:inline-block; margin:0 12px;"><a href="#apresentacao" style="color:#79e0c9; text-decoration:none; font-weight:bold;">Apresentação</a></li>
+        <li style="display:inline-block; margin:0 12px;"><a href="#interface" style="color:#79e0c9; text-decoration:none; font-weight:bold;">Nova Interface</a></li>
+        <li style="display:inline-block; margin:0 12px;"><a href="#manual" style="color:#79e0c9; text-decoration:none; font-weight:bold;">Manual de Uso</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main style="max-width:960px; margin:0 auto; padding:10px 20px 60px 20px;">
+
+    <!-- ===================== SEÇÃO 1: APRESENTAÇÃO DO PROJETISTA ===================== -->
+    <section id="apresentacao" style="background-color:#ffffff; border:2px solid #d8dbd6; border-radius:14px; padding:30px 32px; margin-top:32px;">
+      <h2 style="color:#2E66F0; border-bottom:3px solid #2E66F0; padding-bottom:8px;">1. Apresentação do Projetista</h2>
+
+      <table style="width:100%; border-collapse:collapse; margin:18px 0;">
+        <tbody>
+          <tr>
+            <td style="width:90px; vertical-align:top; padding-right:18px;">
+              <div style="width:80px; height:80px; border-radius:50%; background-color:#2E66F0; color:#ffffff; font-size:32px; font-weight:bold; text-align:center; line-height:80px;">MS</div>
+            </td>
+            <td style="vertical-align:top;">
+              <p style="margin:0 0 10px 0;">
+                Olá! Meu nome é <strong>Marcos</strong> e sou o autor deste projeto, desenvolvido para a disciplina de <em>Desenvolvimento para Internet I </em>.
+              </p>
+              <p style="margin:0;">
+                Como projetista, entendo que meu papel vai muito além de "deixar bonito": é <strong>pensar em quem vai usar</strong>, e todas as pessoas que vão usar, não só a maioria. Um fogão é um objeto do dia a dia que pode se tornar uma barreira ou um facilitador de autonomia, dependendo de como sua interface é desenhada.
+              </p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <blockquote style="margin:20px 0; padding:14px 20px; background-color:#eef4ff; border-left:5px solid #2E66F0; font-style:italic; color:#333333;">
+        "Projetar para todos é também transformar experiências." Reflexão que guiou este trabalho, a partir do material de aula sobre Design, Usabilidade e UX.
+      </blockquote>
+
+      <p>
+        Ao longo deste projeto, apliquei conceitos de <strong>usabilidade</strong> (eficiência, eficácia e satisfação do usuário), as <strong>heurísticas de Nielsen</strong> e princípios de <strong>design inclusivo</strong>, buscando uma solução empática, acessível e segura para o uso de um fogão doméstico.
+      </p>
+
+      <address style="margin-top:20px; font-style:normal; font-size:14px; color:#555555;">
+        Autor: Marcos &middot; Disciplina: Design e Usabilidade / UX &middot; Repositório do projeto: <a href="https://github.com/malexvi/pos-fogao-acessivel" style="color:#2E66F0;">github.com/malexvi/pos-fogao-acessivel</a>
+      </address>
+    </section>
+
+    <!-- ===================== SEÇÃO 2: NOVA INTERFACE DO FOGÃO ===================== -->
+    <section id="interface" style="background-color:#ffffff; border:2px solid #d8dbd6; border-radius:14px; padding:30px 32px; margin-top:32px;">
+      <h2 style="color:#1EBF5F; border-bottom:3px solid #1bbb5d; padding-bottom:8px;">2. Nova Interface do Fogão</h2>
+
+      <figure style="margin:24px 0; text-align:center;">
+        <img src="img/interface-fogao.png" alt="Ilustração da nova interface acessível do fogão: cooktop com 4 bocas identificadas por cor, forma e número, painel de controles frontal com botões grandes e braille, display digital com feedback sonoro e ícones indicando os públicos contemplados (baixa visão, daltonismo, deficiência auditiva, cadeirantes, pessoas de alturas diferentes)." style="max-width:100%; height:auto; border:2px solid #d8dbd6; border-radius:12px;">
+        <figcaption style="margin-top:10px; font-size:13px; color:#666666;">Figura 1: Proposta de interface acessível para o fogão (elaborada pelo autor).</figcaption>
+      </figure>
+
+      <h3 style="color:#333333;">O conceito</h3>
+      <p>
+        A proposta reformula completamente o painel de um fogão de <strong>4 bocas</strong>. Em vez de botões idênticos e um mapeamento confuso entre controle e boca, cada boca ganha uma <strong>identidade própria</strong>: uma cor, uma forma geométrica, um número e uma marcação em braille, e essa mesma identidade se repete, de forma consistente, no botão correspondente do painel frontal.
+      </p>
+
+      <h3 style="color:#333333;">Necessidades que ela busca atender</h3>
+      <ul style="padding-left:22px;">
+        <li><strong>Baixa visão:</strong> alto contraste, textos e ícones grandes, display digital com números ampliados.</li>
+        <li><strong>Daltonismo:</strong> nenhuma informação depende só da cor, pois cor, forma e número sempre andam juntos.</li>
+        <li><strong>Deficiência auditiva:</strong> todo alerta sonoro tem um equivalente visual (luz/ícone) e vibração.</li>
+        <li><strong>Deficiência visual (cegueira):</strong> braille tátil nos botões e bipe sonoro de confirmação a cada ação.</li>
+        <li><strong>Cadeirantes:</strong> painel de controle na frente do fogão, em altura de alcance, sem precisar esticar o braço sobre as panelas quentes.</li>
+        <li><strong>Nanismo e gigantismo:</strong> botões grandes, bem espaçados e posicionados em altura intermediária, pensados para diferentes estaturas.</li>
+        <li><strong>Segurança de todos os usuários:</strong> indicador de calor residual, desligamento automático por tempo e alerta de vibração/luz em caso de esquecimento.</li>
+      </ul>
+
+      <h3 style="color:#333333;">Usabilidade e acessibilidade aplicadas</h3>
+      <p>
+        O design segue diretamente as <strong>heurísticas de usabilidade de Nielsen</strong> trabalhadas em aula:
+      </p>
+      <ol style="padding-left:22px;">
+        <li><strong>Reconhecer em vez de lembrar:</strong> não é preciso memorizar qual botão liga qual boca, pois a posição, a cor, a forma e o braille já indicam.</li>
+        <li><strong>Prevenção de erros:</strong> o mapeamento espacial idêntico entre botões e bocas evita ligar o queimador errado.</li>
+        <li><strong>Visibilidade do estado do sistema:</strong> o display mostra, em tempo real, qual boca está ativa e em qual intensidade.</li>
+        <li><strong>Feedback:</strong> todo giro de botão gera um bipe sonoro de confirmação.</li>
+        <li><strong>Design estético e minimalista:</strong> poucos elementos por painel, sem poluição visual, com bastante espaço em branco.</li>
+      </ol>
+
+      <h3 style="color:#333333;">Como cores, formas, sons, texturas e textos foram pensados</h3>
+      <table style="width:100%; border-collapse:collapse; margin:16px 0; font-size:14px;">
+        <thead>
+          <tr style="background-color:#171717; color:#ffffff;">
+            <th style="padding:10px; text-align:left; border:1px solid #d8dbd6;">Recurso</th>
+            <th style="padding:10px; text-align:left; border:1px solid #d8dbd6;">Aplicação na interface</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background-color:#f4f5f3;">
+            <td style="padding:10px; border:1px solid #d8dbd6;"><strong>Cores</strong></td>
+            <td style="padding:10px; border:1px solid #d8dbd6;">Azul, amarelo, magenta e verde, com alto contraste entre si, usadas sempre em conjunto com forma e número, nunca isoladas.</td>
+          </tr>
+          <tr>
+            <td style="padding:10px; border:1px solid #d8dbd6;"><strong>Formas</strong></td>
+            <td style="padding:10px; border:1px solid #d8dbd6;">Triângulo, círculo, quadrado e losango identificam cada boca de forma tátil e visual, mesmo sem enxergar cores.</td>
+          </tr>
+          <tr style="background-color:#f4f5f3;">
+            <td style="padding:10px; border:1px solid #d8dbd6;"><strong>Sons</strong></td>
+            <td style="padding:10px; border:1px solid #d8dbd6;">Bipe curto ao confirmar uma ação; padrão sonoro diferente para alertas de segurança.</td>
+          </tr>
+          <tr>
+            <td style="padding:10px; border:1px solid #d8dbd6;"><strong>Texturas</strong></td>
+            <td style="padding:10px; border:1px solid #d8dbd6;">Botões com relevo e "estalo" tátil ao girar; pontos em braille gravados abaixo de cada botão.</td>
+          </tr>
+          <tr style="background-color:#f4f5f3;">
+            <td style="padding:10px; border:1px solid #d8dbd6;"><strong>Textos</strong></td>
+            <td style="padding:10px; border:1px solid #d8dbd6;">Fonte grande, sem serifa, alto contraste (texto claro sobre fundo escuro no display).</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===================== SEÇÃO 3: MANUAL DE UTILIZAÇÃO ===================== -->
+    <section id="manual" style="background-color:#ffffff; border:2px solid #d8dbd6; border-radius:14px; padding:30px 32px; margin-top:32px;">
+      <h2 style="color:#D6248C; border-bottom:3px solid #D6248C; padding-bottom:8px;">3. Manual de Utilização do Fogão</h2>
+
+      <p style="background-color:#fff4f8; border-left:5px solid #D6248C; padding:12px 16px;">
+        <strong>Importante:</strong> este fogão possui <strong>4 bocas</strong>. Todas as instruções abaixo se referem ao uso dessas bocas de cocção.
+      </p>
+
+      <h3 style="color:#333333;">Conhecendo os comandos</h3>
+      <dl style="margin:16px 0;">
+        <dt style="font-weight:bold; color:#2E66F0; margin-top:10px;">Botão <mark style="background-color:#eef4ff; padding:2px 6px;">1</mark>: círculo azul com triângulo</dt>
+        <dd style="margin:4px 0 0 20px;">Controla a boca traseira esquerda (a maior).</dd>
+
+        <dt style="font-weight:bold; color:#F0BE1A; margin-top:10px;">Botão <mark style="background-color:#fff9e6; padding:2px 6px;">2</mark>: círculo amarelo com bolinha</dt>
+        <dd style="margin:4px 0 0 20px;">Controla a boca traseira direita.</dd>
+
+        <dt style="font-weight:bold; color:#D6248C; margin-top:10px;">Botão <mark style="background-color:#fff0f8; padding:2px 6px;">3</mark>: círculo magenta com quadrado</dt>
+        <dd style="margin:4px 0 0 20px;">Controla a boca frontal esquerda.</dd>
+
+        <dt style="font-weight:bold; color:#1EBF5F; margin-top:10px;">Botão <mark style="background-color:#eefdf3; padding:2px 6px;">4</mark>: círculo verde com losango</dt>
+        <dd style="margin:4px 0 0 20px;">Controla a boca frontal direita (a maior).</dd>
+      </dl>
+      <p>
+        Cada botão possui uma marcação em <strong>braille</strong> logo abaixo, um <strong>giro com estalo tátil</strong> perceptível ao toque, e emite um <strong>bipe sonoro</strong> a cada posição alterada.
+      </p>
+
+      <h3 style="color:#333333;">Passo a passo: acender uma boca e ajustar a temperatura</h3>
+      <ol style="padding-left:22px;">
+        <li>Verifique, no display, se o número da boca desejada corresponde à cor/forma do botão que você vai girar.</li>
+        <li>Gire o botão correspondente no sentido horário. Você sentirá um pequeno <em>estalo</em> a cada nível.</li>
+        <li>Ao girar, um <strong>bipe sonoro</strong> confirma que o comando foi recebido.</li>
+        <li>O display acende mostrando o ícone de chama e o nível escolhido (de 1 a 5).</li>
+        <li>Para ajustar a temperatura, continue girando o mesmo botão: no sentido horário aumenta o nível, no sentido anti-horário diminui.</li>
+        <li>Para apagar a boca, gire o botão até sentir o estalo de "desligado": o display para de mostrar a chama e emite dois bipes curtos.</li>
+      </ol>
+
+      <h3 style="color:#333333;">Dicas de segurança acessíveis</h3>
+      <ul style="padding-left:22px;">
+        <li>O ícone de <strong>calor residual</strong> (chama vermelha piscando) permanece aceso enquanto a boca ainda está quente, mesmo depois de apagada. Evite tocar na região até que ele apague.</li>
+        <li>O <strong>timer de desligamento automático</strong> apaga a boca sozinho caso ela fique ligada por tempo excessivo sem alteração.</li>
+        <li>Sempre que uma boca é ligada, o painel emite um <strong>alerta de vibração</strong> além do sinal sonoro, útil para quem tem baixa audição.</li>
+        <li>Como o painel de controle fica na frente do fogão, nunca é necessário passar a mão por cima das bocas acesas.</li>
+      </ul>
+
+      <h3 style="color:#333333;">Recursos de áudio e vídeo no manual</h3>
+      <p>
+        Pensando em quem usa leitor de tela ou tem baixa visão, faz sentido incluir um <strong>áudio</strong> de exemplo do bipe de confirmação, assim a pessoa reconhece o som antes mesmo de usar o fogão. Um <strong>vídeo curto</strong> com legendas também ajuda pessoas com deficiência auditiva a entender o passo a passo visualmente, complementando o texto e as imagens.
+      </p>
+
+      <h4 style="color:#555555; margin-bottom:6px;">🔊 Ouça o bipe de confirmação</h4>
+      <audio controls="controls" style="width:100%; max-width:420px;">
+        <source src="audio/bipe-confirmacao.mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio embutido. <a href="audio/bipe-confirmacao.mp3">Baixe o arquivo de áudio</a>.
+      </audio>
+
+      <h4 style="color:#555555; margin-top:22px; margin-bottom:6px;">🎬 Vídeo demonstrativo (com legendas)</h4>
+      <video controls="controls" width="480" style="max-width:100%; border:2px solid #d8dbd6; border-radius:10px; background-color:#000000;">
+        <source src="video/demo-uso.mp4" type="video/mp4">
+        Seu navegador não suporta vídeo embutido. <a href="video/demo-uso.mp4">Baixe o arquivo de vídeo</a>.
+      </video>
+      <p style="font-size:13px; color:#777777; margin-top:6px;">
+        O vídeo mostra o passo de girar o Botão 1 e ouvir o bipe de confirmação, com legendas na tela.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer style="background-color:#171717; color:#c9c9c9; text-align:center; padding:22px 20px; margin-top:10px; font-size:13px;">
+    <p style="margin:0;">Projeto acadêmico: Design e Usabilidade / UX &middot; Fogão Acessível &middot; <time datetime="2026-08-02">2026</time></p>
+    <p style="margin:6px 0 0 0;">Desenvolvido com <abbr title="HyperText Markup Language" style="color:#79e0c9;">HTML</abbr> e <abbr title="Cascading Style Sheets (inline)" style="color:#79e0c9;">CSS</abbr> inline, sem JavaScript.</p>
+  </footer>
+
+</body>
+</html>
